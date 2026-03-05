@@ -1,0 +1,44 @@
+<html>
+<head>
+ <script 	id="sap-ui-bootstrap"
+	            src="https://sapui5.hana.ondemand.com/resources/sap-ui-core.js"
+	            data-sap-ui-theme="sap_horizon"
+	            data-sap-ui-libs="sap.m"
+				data-sap-ui-resourceroots = '{
+					
+				 "jindal"  : "./" 	
+				}'
+					>
+
+				</script>
+	
+				<script>
+				     
+/*				var obtn = new sap.m.Button({
+					text  :  "Click Me" ,
+					press : function(){
+						
+						alert("Clicked") ;
+					} */
+					
+			 var oview = new sap.ui.view( {
+				viewName : "jindal.view.app" ,
+				type : "XML"
+				
+}
+			 );
+			 	
+			 			 var oview2 = new sap.ui.view( {
+			 				viewName : "jindal.view.Main" ,
+			 				type : "XML"
+			 				
+			 }
+			 			 );	
+				oview.byId("idApp").addPage(oview2) ;		 
+				oview.placeAt("content");
+
+							 </script>				
+				
+</head>	
+<body class="sapUiBody" id="content">Welcome to world of HTML</body>
+</html>
